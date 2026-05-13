@@ -1,0 +1,11 @@
+{
+  "name": "@ledger/tsconfig",
+  "version": "0.0.0",
+  "private": true,
+  "files": ["base.json", "react-library.json", "node.json"],
+  "exports": {
+    "./base.json": "./base.json",
+    "./node.json": "./node.json",
+    "./react-library.json": "./react-library.json"
+  }
+}

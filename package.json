@@ -1,0 +1,22 @@
+{
+  "name": "ledger",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "db:generate": "pnpm --filter @ledger/db run generate",
+    "db:migrate": "pnpm --filter @ledger/db run migrate"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "drizzle-orm": "0.38.3"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+# Dependencies & build
+node_modules
+dist
+.turbo
+apps/web/dist
+*.tsbuildinfo
+
+# Expo / React Native
+.expo
+apps/mobile/.expo
+apps/mobile/android
+apps/mobile/ios
+
+# Environment & secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+.direnv/
+
+# Keys, certs, keystores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+
+# Cloud / CI local auth (often contain tokens)
+.vercel
+.wrangler/
+.dev.vars
+
+# Service account & similar JSON key dumps (adjust if you add a committed fixture matching this)
+*credentials*.json
+
+# Logs & coverage
+*.log
+.pnpm-debug.log*
+coverage
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+
+# App-local overrides
+*.local

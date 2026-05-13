@@ -1,0 +1,64 @@
+{
+  "name": "@ledger/db",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./schema-sqlite": {
+      "types": "./src/schema-sqlite.ts",
+      "default": "./src/schema-sqlite.ts"
+    },
+    "./schema-pg": {
+      "types": "./src/schema-pg.ts",
+      "default": "./src/schema-pg.ts"
+    },
+    "./expo": {
+      "types": "./src/expo.ts",
+      "default": "./src/expo.ts"
+    },
+    "./sqlite-db": {
+      "types": "./src/sqlite-db.ts",
+      "default": "./src/sqlite-db.ts"
+    },
+    "./queries": {
+      "types": "./src/queries.ts",
+      "default": "./src/queries.ts"
+    },
+    "./bootstrap-sqlite": {
+      "types": "./src/bootstrap-sqlite.ts",
+      "default": "./src/bootstrap-sqlite.ts"
+    },
+    "./seed-defaults": {
+      "types": "./src/seed-defaults.ts",
+      "default": "./src/seed-defaults.ts"
+    },
+    "./mutations-sqlite": {
+      "types": "./src/mutations-sqlite.ts",
+      "default": "./src/mutations-sqlite.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "generate": "drizzle-kit generate --config drizzle.sqlite.config.ts",
+    "migrate": "drizzle-kit migrate --config drizzle.sqlite.config.ts",
+    "lint": "echo \"no eslint in @ledger/db\"",
+    "test": "echo \"no tests\""
+  },
+  "dependencies": {
+    "@ledger/domain": "workspace:*",
+    "drizzle-orm": "^0.38.3"
+  },
+  "devDependencies": {
+    "@ledger/tsconfig": "workspace:*",
+    "drizzle-kit": "^0.30.1",
+    "typescript": "^5.7.2"
+  },
+  "peerDependencies": {
+    "expo-sqlite": ">=14.0.0"
+  },
+  "peerDependenciesMeta": {
+    "expo-sqlite": {
+      "optional": true
+    }
+  }
+}
